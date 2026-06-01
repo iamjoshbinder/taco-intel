@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "TACO Frontend (Vite)",
+      "runtimeExecutable": "/Users/joshbinder/.nvm/versions/node/v20.20.0/bin/node",
+      "runtimeArgs": ["/Users/joshbinder/Desktop/TACO APP/node_modules/vite/bin/vite.js"],
+      "port": 5173
+    },
+    {
+      "name": "TACO Backend (Express)",
+      "runtimeExecutable": "/Users/joshbinder/.nvm/versions/node/v20.20.0/bin/node",
+      "runtimeArgs": ["server/index.js"],
+      "port": 3001
+    },
+    {
+      "name": "TACO Full Stack (Both)",
+      "runtimeExecutable": "/Users/joshbinder/.nvm/versions/node/v20.20.0/bin/npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 5173
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+[
+  {
+    "step": 1,
+    "label": "Information Pressure",
+    "desc": "Leaks, reports, unnamed officials. 'The US is considering...' language. Saber-rattling begins.",
+    "signal": "WATCH",
+    "action": "No position change. Begin monitoring oil futures, defense stocks (LMT, RTX, NOC). Set price alerts on crude.",
+    "assets": { "equities": "NEUTRAL", "oil": "WATCH", "gold": "SLIGHT BUY", "vix": "WATCH" },
+    "timing": "Days 1-7",
+    "keywords": ["considering", "unnamed officials", "reports suggest", "sources say", "contingency"],
+    "recommendations": [
+      { "action": "WATCH", "asset": "XLE", "conviction": "LOW", "note": "Monitor oil futures" },
+      { "action": "WATCH", "asset": "LMT", "conviction": "LOW", "note": "Defense sector alert" },
+      { "action": "BUY", "asset": "GLD", "conviction": "LOW", "note": "Small gold position" }
+    ]
+  },
+  {
+    "step": 2,
+    "label": "Threats Ramp Up / Posturing",
+    "desc": "Trump tweets/posts directly. Military assets moved. Language becomes specific. Allies briefed.",
+    "signal": "REDUCE RISK",
+    "action": "Reduce equity exposure 15-20%. Buy OIL (USO/XLE). Add gold (GLD). Start scaling into defensive names.",
+    "assets": { "equities": "REDUCE", "oil": "BUY", "gold": "BUY", "vix": "RISING" },
+    "timing": "Days 7-14",
+    "keywords": ["military assets", "deployed", "carrier", "strike group", "briefed allies", "all options"],
+    "recommendations": [
+      { "action": "SELL", "asset": "SPY", "conviction": "MEDIUM", "note": "Reduce 15-20%" },
+      { "action": "BUY", "asset": "USO", "conviction": "HIGH", "note": "Oil hedge" },
+      { "action": "BUY", "asset": "XLE", "conviction": "HIGH", "note": "Energy sector" },
+      { "action": "BUY", "asset": "GLD", "conviction": "HIGH", "note": "Safe haven" }
+    ]
+  },
+  {
+    "step": 3,
+    "label": "Friday Night Strike / Action",
+    "desc": "Major action breaks after 4PM ET Friday. Airstrike, sanctions, military deployment. Weekend buffer deployed.",
+    "signal": "SELL / HEDGE",
+    "action": "Sell equities into Sunday futures gap-down. Buy crude oil hard. Maximum fear entry for energy. DOW -500 to -1100 Monday.",
+    "assets": { "equities": "SELL", "oil": "STRONG BUY", "gold": "STRONG BUY", "vix": "SPIKE" },
+    "timing": "Friday Night",
+    "keywords": ["strike", "airstrike", "sanctions", "deployed", "military action", "friday night"],
+    "recommendations": [
+      { "action": "SELL", "asset": "SPY", "conviction": "VERY HIGH", "note": "Sell into gap-down" },
+      { "action": "BUY", "asset": "USO", "conviction": "VERY HIGH", "note": "Max fear entry for oil" },
+      { "action": "BUY", "asset": "GLD", "conviction": "VERY HIGH", "note": "Safe haven surge" },
+      { "action": "BUY", "asset": "LMT", "conviction": "HIGH", "note": "Defense stocks" }
+    ]
+  },
+  {
+    "step": 4,
+    "label": "Risk Premiums Priced In",
+    "desc": "Monday-Tuesday panic. Markets price in worst case. Bond yields fall. Safe havens surge.",
+    "signal": "HOLD SHORTS / HOLD OIL",
+    "action": "Hold energy and defensive positions. Do NOT buy equities yet. Multiple dead cat bounces expected.",
+    "assets": { "equities": "HOLD SHORT", "oil": "HOLD", "gold": "HOLD", "vix": "ELEVATED" },
+    "timing": "Days 1-5 Post-Strike",
+    "keywords": ["panic", "worst case", "risk premium", "bond yields", "safe haven"],
+    "recommendations": [
+      { "action": "HOLD", "asset": "USO", "conviction": "HIGH", "note": "Hold energy positions" },
+      { "action": "HOLD", "asset": "GLD", "conviction": "HIGH", "note": "Hold safe haven" },
+      { "action": "HOLD", "asset": "LMT", "conviction": "HIGH", "note": "Hold defense" }
+    ]
+  },
+  {
+    "step": 5,
+    "label": "'Forever War' Language",
+    "desc": "Trump says conflict could last 'forever' or uses extreme language. This is the negotiation ceiling, not sincere.",
+    "signal": "NEAR BOTTOM - CAUTIOUS BUY",
+    "action": "Begin first equity tranche. Peak escalation rhetoric. Not the last dip, but getting close.",
+    "assets": { "equities": "START BUY", "oil": "HOLD", "gold": "HOLD", "vix": "WATCH" },
+    "timing": "~Day 10",
+    "keywords": ["forever", "unlimited", "total destruction", "never ending", "all options"],
+    "recommendations": [
+      { "action": "BUY", "asset": "SPY", "conviction": "MEDIUM", "note": "First tranche - peak rhetoric" },
+      { "action": "HOLD", "asset": "USO", "conviction": "MEDIUM", "note": "Still holding energy" },
+      { "action": "HOLD", "asset": "GLD", "conviction": "MEDIUM", "note": "Maintain hedge" }
+    ]
+  },
+  {
+    "step": 6,
+    "label": "Market Prices Prolonged Conflict",
+    "desc": "Third dip. Structural position changes. Hedge funds extend shorts. Oil at extreme premium. Retail panic-selling. This is the structural low.",
+    "signal": "MAXIMUM OPPORTUNITY",
+    "action": "Full equity accumulation. The 'third dip' — where positions structurally change. Buy SPY/QQQ aggressively. Sell oil into spikes.",
+    "assets": { "equities": "AGGRESSIVE BUY", "oil": "START SELLING", "gold": "HOLD", "vix": "PEAK SELL" },
+    "timing": "Day 10-20",
+    "keywords": ["structural", "third dip", "capitulation", "panic selling", "shorts extend"],
+    "recommendations": [
+      { "action": "BUY", "asset": "SPY", "conviction": "VERY HIGH", "note": "STRUCTURAL LOW - aggressive buy" },
+      { "action": "BUY", "asset": "QQQ", "conviction": "VERY HIGH", "note": "Third dip - max opportunity" },
+      { "action": "SELL", "asset": "USO", "conviction": "MEDIUM", "note": "Start scaling out oil" },
+      { "action": "SELL", "asset": "UVXY", "conviction": "HIGH", "note": "VIX at peak" }
+    ]
+  },
+  {
+    "step": 7,
+    "label": "Conditional De-Escalation Signals",
+    "desc": "Trump hints at possible deal. 'Ending soon' but 'not this week.' Opponent signals openness. Reports of 'secret talks.'",
+    "signal": "PREPARE REVERSAL",
+    "action": "Reduce oil, add equities. The deal is coming. Position ahead of it.",
+    "assets": { "equities": "ADD", "oil": "REDUCE", "gold": "REDUCE", "vix": "SELL" },
+    "timing": "Day 15-25",
+    "keywords": ["ending soon", "talks", "secret negotiations", "de-escalation", "openness"],
+    "recommendations": [
+      { "action": "BUY", "asset": "SPY", "conviction": "HIGH", "note": "Deal coming - position ahead" },
+      { "action": "BUY", "asset": "QQQ", "conviction": "HIGH", "note": "Reversal phase" },
+      { "action": "SELL", "asset": "USO", "conviction": "HIGH", "note": "Oil reversal beginning" },
+      { "action": "SELL", "asset": "GLD", "conviction": "MEDIUM", "note": "Reduce safe haven" }
+    ]
+  },
+  {
+    "step": 8,
+    "label": "Deal Framework Appears",
+    "desc": "Specific framework leaks. 'Ceasefire terms,' 'concessions.' Back-channel diplomacy confirmed. Oil falling.",
+    "signal": "BUY AGGRESSIVELY",
+    "action": "Maximum long equities. Sell remaining oil. Buy airlines, consumer discretionary, financials.",
+    "assets": { "equities": "FULL BUY", "oil": "SELL", "gold": "SELL", "vix": "SELL" },
+    "timing": "Day 20-30",
+    "keywords": ["ceasefire", "framework", "concessions", "back-channel", "terms"],
+    "recommendations": [
+      { "action": "BUY", "asset": "SPY", "conviction": "VERY HIGH", "note": "Maximum long" },
+      { "action": "BUY", "asset": "JETS", "conviction": "HIGH", "note": "Airlines recovery play" },
+      { "action": "BUY", "asset": "XLF", "conviction": "HIGH", "note": "Financials repricing" },
+      { "action": "SELL", "asset": "USO", "conviction": "VERY HIGH", "note": "Sell remaining oil" }
+    ]
+  },
+  {
+    "step": 9,
+    "label": "Deal Announced",
+    "desc": "Official announcement. Trump frames it as victory. Markets violently reprice higher.",
+    "signal": "SELL INTO SPIKE",
+    "action": "Sell 50-70% into the announcement spike. Retail FOMO buys your position. Keep runner.",
+    "assets": { "equities": "SELL PARTIALLY", "oil": "FLAT", "gold": "FLAT", "vix": "SELL" },
+    "timing": "Deal Day",
+    "keywords": ["deal", "agreement", "historic", "peace", "signed", "victory"],
+    "recommendations": [
+      { "action": "SELL", "asset": "SPY", "conviction": "HIGH", "note": "Sell 50-70% into spike" },
+      { "action": "SELL", "asset": "QQQ", "conviction": "HIGH", "note": "Retail FOMO is your exit" }
+    ]
+  },
+  {
+    "step": 10,
+    "label": "Market Repricing Complete",
+    "desc": "Follow-through rally. Record highs possible. Risk premium fully unwound. Post-deal drift.",
+    "signal": "TAKE PROFIT / RESET",
+    "action": "Exit remaining longs at resistance. Move to cash. Reload for next cycle.",
+    "assets": { "equities": "SELL / CASH", "oil": "NEUTRAL", "gold": "NEUTRAL", "vix": "NEUTRAL" },
+    "timing": "Post-Deal Weeks",
+    "keywords": ["record high", "all time high", "repricing", "risk premium", "cycle complete"],
+    "recommendations": [
+      { "action": "SELL", "asset": "SPY", "conviction": "HIGH", "note": "Exit runners at resistance" },
+      { "action": "HOLD_CASH", "asset": "CASH", "conviction": "HIGH", "note": "Reset for next cycle" }
+    ]
+  }
+]

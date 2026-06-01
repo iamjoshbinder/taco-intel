@@ -1,0 +1,164 @@
+[
+  {
+    "step": 1,
+    "label": "Cryptic Post",
+    "desc": "Trump posts vague hint about incoming tariffs on a country/sector. Markets drift slightly lower. Retail still calm.",
+    "signal": "WATCH",
+    "action": "Begin scanning for affected sectors. Set GTC limit buy orders 10-15% below current price on quality names. No action yet.",
+    "assets": { "equities": "NEUTRAL", "oil": "NEUTRAL", "gold": "SLIGHT BUY", "vix": "WATCH" },
+    "timing": "Days 1-3",
+    "keywords": ["considering", "looking at", "maybe", "could", "thinking about", "reviewing"],
+    "recommendations": [
+      { "action": "WATCH", "asset": "SPY", "conviction": "LOW", "note": "Set alerts 10-15% below current" },
+      { "action": "WATCH", "asset": "QQQ", "conviction": "LOW", "note": "Identify affected sectors" },
+      { "action": "BUY", "asset": "GLD", "conviction": "LOW", "note": "Small gold hedge position" }
+    ]
+  },
+  {
+    "step": 2,
+    "label": "Large Rate Announced",
+    "desc": "50%+ tariff announced publicly. Market crashes. Fear spikes, VIX surges.",
+    "signal": "SELL / HEDGE",
+    "action": "Reduce equities exposure 20-30%. Buy SPY puts 2-4 weeks out. Buy gold. Do NOT chase shorts.",
+    "assets": { "equities": "REDUCE", "oil": "NEUTRAL", "gold": "BUY", "vix": "SPIKE" },
+    "timing": "Day 3-5",
+    "keywords": ["announce", "tariff", "effective immediately", "50%", "100%", "reciprocal"],
+    "recommendations": [
+      { "action": "SELL", "asset": "SPY", "conviction": "HIGH", "note": "Reduce 20-30% exposure" },
+      { "action": "BUY", "asset": "GLD", "conviction": "HIGH", "note": "Fear hedge" },
+      { "action": "BUY", "asset": "UVXY", "conviction": "MEDIUM", "note": "VIX spike play" }
+    ]
+  },
+  {
+    "step": 3,
+    "label": "Head-Fake Rally / Fresh Lows",
+    "desc": "Dip buyers step in. Brief rally. Then fails and makes fresh lows. Smart money begins quietly accumulating.",
+    "signal": "ACCUMULATE (DCA)",
+    "action": "Start first tranche buy (25% position). Focus on SPY, QQQ, sector ETFs affected by tariffs.",
+    "assets": { "equities": "DCA BUY", "oil": "NEUTRAL", "gold": "HOLD", "vix": "ELEVATED" },
+    "timing": "Day 5-10",
+    "keywords": ["rally", "bounce", "recovery", "buying opportunity", "oversold"],
+    "recommendations": [
+      { "action": "BUY", "asset": "SPY", "conviction": "MEDIUM", "note": "25% tranche - DCA entry" },
+      { "action": "BUY", "asset": "QQQ", "conviction": "MEDIUM", "note": "25% tranche" },
+      { "action": "HOLD", "asset": "GLD", "conviction": "MEDIUM", "note": "Keep hedge" }
+    ]
+  },
+  {
+    "step": 4,
+    "label": "Friday Night Double-Down",
+    "desc": "After market close Friday, Trump escalates further. New tariff threat or expansion.",
+    "signal": "HOLD / ADD",
+    "action": "Do NOT sell into Friday panic. Add second tranche over the weekend. Set weekend news alerts.",
+    "assets": { "equities": "ADD", "oil": "SLIGHT BUY", "gold": "HOLD", "vix": "ELEVATED" },
+    "timing": "Friday Evening",
+    "keywords": ["escalate", "expand", "additional", "friday", "weekend", "after hours"],
+    "recommendations": [
+      { "action": "BUY", "asset": "SPY", "conviction": "HIGH", "note": "Add 2nd tranche - buying signal in disguise" },
+      { "action": "HOLD", "asset": "QQQ", "conviction": "HIGH", "note": "Do NOT sell into panic" },
+      { "action": "BUY", "asset": "XLE", "conviction": "LOW", "note": "Slight oil hedge" }
+    ]
+  },
+  {
+    "step": 5,
+    "label": "Target Country Responds",
+    "desc": "Saturday: target nation issues counter-threat, press conference, or retaliatory announcement.",
+    "signal": "HOLD",
+    "action": "Hold positions. Counter-response is expected and scripted. Do not react to rhetoric.",
+    "assets": { "equities": "HOLD", "oil": "HOLD", "gold": "HOLD", "vix": "WATCH" },
+    "timing": "Saturday",
+    "keywords": ["retaliate", "counter", "respond", "countermeasures", "reciprocal"],
+    "recommendations": [
+      { "action": "HOLD", "asset": "SPY", "conviction": "HIGH", "note": "Scripted response - ignore" },
+      { "action": "HOLD", "asset": "QQQ", "conviction": "HIGH", "note": "Theater phase" },
+      { "action": "HOLD", "asset": "GLD", "conviction": "MEDIUM", "note": "Maintain hedge" }
+    ]
+  },
+  {
+    "step": 6,
+    "label": "Trump Posts 'Working on Solution'",
+    "desc": "Sunday pre-futures: Trump posts that he is 'working on something' or 'talks are happening.'",
+    "signal": "PREPARE TO BUY",
+    "action": "Prepare full buy. Set market-on-open orders for Monday. Maximum conviction entry point.",
+    "assets": { "equities": "STRONG BUY", "oil": "REDUCE", "gold": "REDUCE", "vix": "SELL" },
+    "timing": "Sunday Pre-Futures",
+    "keywords": ["working on", "talks", "solution", "progress", "productive", "good call"],
+    "recommendations": [
+      { "action": "BUY", "asset": "SPY", "conviction": "VERY HIGH", "note": "CLEAREST BUY SIGNAL - full position" },
+      { "action": "BUY", "asset": "QQQ", "conviction": "VERY HIGH", "note": "Market-on-open Monday" },
+      { "action": "SELL", "asset": "GLD", "conviction": "MEDIUM", "note": "Reduce safe haven" },
+      { "action": "SELL", "asset": "UVXY", "conviction": "HIGH", "note": "VIX will collapse" }
+    ]
+  },
+  {
+    "step": 7,
+    "label": "Futures Gap Up, Lose Momentum",
+    "desc": "Futures open sharply higher Sunday 6PM ET. Momentum fades into Monday open.",
+    "signal": "BUY THE DIP IN RALLY",
+    "action": "If you missed step 6, buy the intraday dip Monday. Real move comes Tuesday-Wednesday.",
+    "assets": { "equities": "BUY", "oil": "REDUCE", "gold": "HOLD", "vix": "SELL" },
+    "timing": "Sunday 6PM - Monday AM",
+    "keywords": ["futures", "gap up", "rally", "momentum", "fade"],
+    "recommendations": [
+      { "action": "BUY", "asset": "SPY", "conviction": "HIGH", "note": "Buy intraday dip if missed step 6" },
+      { "action": "BUY", "asset": "QQQ", "conviction": "HIGH", "note": "Real move Tue-Wed" }
+    ]
+  },
+  {
+    "step": 8,
+    "label": "Bessent on TV",
+    "desc": "Treasury Secretary Bessent appears on morning TV. Tone is reassuring. 'Constructive negotiations underway.'",
+    "signal": "BUY CONFIRMATION",
+    "action": "Full position. Institutional confirmation. Historically precedes deal within 2-4 weeks.",
+    "assets": { "equities": "FULL BUY", "oil": "NEUTRAL", "gold": "REDUCE", "vix": "SELL" },
+    "timing": "Monday-Tuesday",
+    "keywords": ["Bessent", "constructive", "negotiations", "Treasury", "CNBC", "Fox Business"],
+    "recommendations": [
+      { "action": "BUY", "asset": "SPY", "conviction": "VERY HIGH", "note": "Full position - institutional confirmation" },
+      { "action": "BUY", "asset": "QQQ", "conviction": "VERY HIGH", "note": "Deal within 2-4 weeks" },
+      { "action": "SELL", "asset": "GLD", "conviction": "MEDIUM", "note": "Risk-on rotation" }
+    ]
+  },
+  {
+    "step": 9,
+    "label": "Admin Members Tease Deal",
+    "desc": "Over 2-4 weeks, officials appear on media teasing frameworks, timelines, positive signals.",
+    "signal": "HOLD LONGS",
+    "action": "Hold full long positions. Drift-higher phase. Trail stops under recent lows. Plan exit levels.",
+    "assets": { "equities": "HOLD LONG", "oil": "NEUTRAL", "gold": "NEUTRAL", "vix": "LOW" },
+    "timing": "2-4 Weeks",
+    "keywords": ["framework", "timeline", "progress", "close to", "Lutnick", "Navarro"],
+    "recommendations": [
+      { "action": "HOLD", "asset": "SPY", "conviction": "HIGH", "note": "Trail stops, plan exits" },
+      { "action": "HOLD", "asset": "QQQ", "conviction": "HIGH", "note": "Drift higher phase" }
+    ]
+  },
+  {
+    "step": 10,
+    "label": "Deal Announced / Record High",
+    "desc": "Trump announces new trade deal. Market hits all-time high. Retail FOMO buying.",
+    "signal": "SELL / TAKE PROFIT",
+    "action": "Sell 50-75% of position into the announcement spike. Keep a runner. Retail is buying your shares.",
+    "assets": { "equities": "SELL", "oil": "NEUTRAL", "gold": "BUY", "vix": "WATCH" },
+    "timing": "Deal Day",
+    "keywords": ["deal", "agreement", "historic", "signed", "trade deal", "FOMO"],
+    "recommendations": [
+      { "action": "SELL", "asset": "SPY", "conviction": "HIGH", "note": "Sell 50-75% into spike" },
+      { "action": "SELL", "asset": "QQQ", "conviction": "HIGH", "note": "Retail buying your shares" },
+      { "action": "BUY", "asset": "GLD", "conviction": "LOW", "note": "Rebuild hedge" }
+    ]
+  },
+  {
+    "step": 11,
+    "label": "RESET - Repeat Begins",
+    "desc": "Cycle complete. Trump begins hinting at next target. Pattern re-initiates.",
+    "signal": "RESET",
+    "action": "Full cash or minimal position. Reload GTC orders. Watch for Step 1 signals on next target.",
+    "assets": { "equities": "NEUTRAL", "oil": "NEUTRAL", "gold": "NEUTRAL", "vix": "NEUTRAL" },
+    "timing": "Post-Deal",
+    "keywords": ["next", "new target", "another", "reviewing"],
+    "recommendations": [
+      { "action": "HOLD_CASH", "asset": "CASH", "conviction": "HIGH", "note": "Reset - wait for next cycle" }
+    ]
+  }
+]
